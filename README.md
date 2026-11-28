@@ -2,7 +2,21 @@
 
 Aplicație web interactivă pentru analiză financiară (XAU/USD) construită cu Streamlit.
 
-![App Preview](https://via.placeholder.com/800x450/0e1117/ff4b4b?text=Streamlit+Trading+Analysis+App)
+## Live Demo
+
+**[Open Live App →](https://trading-analysis-app.streamlit.app)**
+
+> Dacă link-ul nu funcționează încă, urmează pașii de deploy de mai jos (2 minute, gratuit).
+
+## Deploy pe Streamlit Community Cloud (gratuit)
+
+1. Mergi pe [share.streamlit.io](https://share.streamlit.io)
+2. Conectează contul GitHub
+3. Selectează acest repository
+4. Main file: `app.py`
+5. Deploy
+
+Link-ul live va arăta astfel: `https://trading-analysis-app.streamlit.app`
 
 ## Features
 - Selectare perioadă
@@ -11,21 +25,8 @@ Aplicație web interactivă pentru analiză financiară (XAU/USD) construită cu
 - Tabel de date
 - Design responsive
 
-## Screenshots
-
-### Main Dashboard
-![Main Dashboard](https://via.placeholder.com/800x500/0e1117/00d4ff?text=Main+Dashboard+with+Metrics)
-
-### Interactive Chart
-![Price Chart](https://via.placeholder.com/800x400/0e1117/3fb950?text=Price+Evolution+Chart)
-
-> Pentru capturi reale: rulează aplicația și folosește instrumentele de screenshot ale browserului.
-
 ## Rulare locală
 ```bash
 pip install -r requirements.txt
 streamlit run app.py
 ```
-
-## Deploy
-Poate fi pus pe Streamlit Community Cloud gratuit.
